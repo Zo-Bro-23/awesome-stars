@@ -273,7 +273,6 @@
 - [califyn/andover-housing](https://github.com/califyn/andover-housing) - A report on housing at Phillips Academy. || Made by the Bias Group @ The Workshop 2022
 - [Zo-Bro-23/portfolio](https://github.com/Zo-Bro-23/portfolio) - My portfolio website
 - [jeffreytse/oh-my-resume](https://github.com/jeffreytse/oh-my-resume) - 🍉 Oh, my resume!
-- [jeffreytse/jekyll-theme-yat](https://github.com/jeffreytse/jekyll-theme-yat) - 🎨 Yet another theme for elegant writers with modern flat style and beautiful night/dark mode.
 - [michellexliu/receiptify](https://github.com/michellexliu/receiptify) - 
 - [georgebrock/1pass](https://github.com/georgebrock/1pass) - A command line interface for 1Password
 - [techx/hackmit-code](https://github.com/techx/hackmit-code) - :recycle: HackMIT's open source projects
@@ -459,6 +458,7 @@
 - [Somsubhra/github-release-stats](https://github.com/Somsubhra/github-release-stats) - Get the latest release stats of your project on Github
 - [samuelmeuli/action-electron-builder](https://github.com/samuelmeuli/action-electron-builder) - :electron: GitHub Action for building and releasing Electron apps
 - [suisei-cn/actions-download-file](https://github.com/suisei-cn/actions-download-file) - An action used to filter out a URL and download files for further works.
+- [jeffreytse/jekyll-theme-yat](https://github.com/jeffreytse/jekyll-theme-yat) - 🎨 Yet another theme for elegant writers with modern flat style and beautiful night/dark mode.
 - [Zo-Bro-23/githubusercontent](https://github.com/Zo-Bro-23/githubusercontent) - My ISP blocked the raw.githubusercontent.com domain (😕), so I wrote code to bypass the restriction!
 - [Zo-Bro-23/population-simulation-web](https://github.com/Zo-Bro-23/population-simulation-web) - A website that runs population (genetics) simulations based on Hardy-Weinberg principles
 - [Zo-Bro-23/population-simulation](https://github.com/Zo-Bro-23/population-simulation) - NPM package that runs population simulations based on Hardy-Weinberg principles
